@@ -6,7 +6,7 @@
 * Page d'inscription accessible (_landing page_)
 * Une base de données relationnelles d'entreprises, avec critères de calcul de correspondance (_matching_), qui comporte déjà >25.000 entrées 
 
-# les solutions logicielles mises en oeuvre sont:
+# Solutions logicielles mises en oeuvre sont:
 * Framework de développement Gatsby, qui cumule les avantages suivants:
    * Construction et itération rapide
    * Dite statique généré, très rapide même sur mobile (cf. [PWA: progressive web apps](https://developers.google.com/web/progressive-web-apps/))
