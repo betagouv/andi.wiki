@@ -15,7 +15,7 @@
 * un serveur VPS chez OVH, système d'exploitation Debian
 * Matomo, outil de mesure de statistiques, d'audience et de comportement utilisateur
 * Hotjar, outil d'analyse de session utilisateur
-* backend mail (basin, https://usebasin.com)
+* Backend mail formulaire d'inscription (basin, https://usebasin.com)
 * Feuilles de calcul, base de données partagée (airtable, https://airtable.com)
 * Base de données relationnelle PostgreSQL, sur notre instance OVH
 * Outils de récupération, traitement de et analyses de données (python)
