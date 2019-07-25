@@ -25,4 +25,5 @@
 * Base de données des personnes ayant manifesté un intérêt pour l'immersion en entreprise
 * Algorithmes de recherche de correspondance (_matching_) entre candidats et entreprises
 * Perfectionnement de la page d'accueil et de son accessibilité technique
+* Transfert gestion et stockage d'outils tiers sur notre propre instance 
 
