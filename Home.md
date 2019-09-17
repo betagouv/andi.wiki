@@ -23,9 +23,9 @@
 
 # Solutions logicielles développées pour les besoins d'ANDi
 ## Outil de matching:
-Requête SQL (PostgreSQL) complexe accessible et paramétrable via un outil en ligne de commande (Python), intégré gGogle Drive, qui utilise la DB entreprises, des fiches de correspondance ROME->NAF établies d'après différentes sources et les critères propres au profil pour établir des groupes ordonnés d'entreprises qui répondent aux besoins formulés. Pour plus d'infos, voir [doc](misc/matching/README.md)
+Requête SQL (PostgreSQL) complexe accessible et paramétrable via un outil en ligne de commande (Python), intégré gGogle Drive, qui utilise la DB entreprises, des fiches de correspondance ROME->NAF établies d'après différentes sources et les critères propres au profil pour établir des groupes ordonnés d'entreprises qui répondent aux besoins formulés. Pour plus d'infos, voir la [documentation](https://github.com/betagouv/andi/blob/master/misc/matching/README.md).
 
-Sources utilisées pour écrire les fiches ROME=>NAF:
+### Sources utilisées pour écrire les fiches ROME=>NAF:
 * fiches de correspondance ROME / NAF
   * http://www.pole-emploi.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/Open-data/ROME/Naf2008_Rome_V3.pdf
   * https://public.opendatasoft.com/explore/dataset/2015_juin_naf2008_rome_v8350487073607781973/table/?flg=fr
