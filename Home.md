@@ -29,6 +29,8 @@ Requête SQL (PostgreSQL) complexe accessible et paramétrable via un outil en l
 * fiches de correspondance ROME / NAF
   * http://www.pole-emploi.org/files/live/sites/peorg/files/documents/Statistiques-et-analyses/Open-data/ROME/Naf2008_Rome_V3.pdf
   * https://public.opendatasoft.com/explore/dataset/2015_juin_naf2008_rome_v8350487073607781973/table/?flg=fr
+* Ressources code rome et autres rome associés
+  * http://rome.adem.public.lu/fiches_rome/B1501.html
 * tableaux codes naf
   * https://blog.easyfichiers.com/wp-content/uploads/2014/08/Liste-code-naf-ape.pdf
 * Chiffres des embauches par code APE et code ROME:
