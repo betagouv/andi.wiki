@@ -13,6 +13,9 @@
    * Dite statique généré, très rapide même sur mobile (cf. [PWA: progressive web apps](https://developers.google.com/web/progressive-web-apps/))
    * Utilise React, framework reconnu qui intègre directement des outils de contrôle de l'accessibilité
    * Sécurité renforcée (contenu statique)
+   * Outils de validation a11y (alimentés par [axe](https://www.deque.com/axe/) ):
+     * [React-axe](https://github.com/dequelabs/react-axe) outil d'audit d'accessibilité dans la console navigateur 
+     * [Cypress-axe](https://vanslaars.io/post/introducing-cypress-axe/) validation d'accessibilité du site dans le pipeline CI/CD
 * un serveur VPS chez OVH, système d'exploitation Debian
 * Matomo, outil de mesure de statistiques, d'audience et de comportement utilisateur
 * Hotjar, outil d'analyse de session utilisateur
